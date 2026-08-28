@@ -1,0 +1,430 @@
+﻿{
+  "companie": {
+    "nume": "Materiale de Construcție RUVILIM",
+    "brand": "RUVILIM",
+    "slogan": "Tot pentru construcții, mereu disponibil în Ungheni.",
+    "misiune": "Calitate garantată, greutate exactă și livrare promptă în 60 de minute.",
+    "an_fondare": "2026",
+    "locatie": {
+      "adresa": "Str. Oleg Ungureanu 1",
+      "oras": "Ungheni",
+      "municipiu": "Mun. Ungheni",
+      "tara": "Republica Moldova",
+      "adresa_completa": "Str. Oleg Ungureanu 1, or. Ungheni, Republica Moldova",
+      "harta_google_url": "https://maps.google.com/?q=Strada+Oleg+Ungureanu+1,+or.+Ungheni,+Republica+Moldova",
+      "harta_embed_url": "https://maps.google.com/maps?q=Strada+Oleg+Ungureanu+1,+or.+Ungheni,+Republica+Moldova&t=&z=16&ie=UTF8&iwloc=&output=embed"
+    },
+    "contact": {
+      "telefon_mobil": "069994313",
+      "telefon_fix": "0-236-27593",
+      "whatsapp": {
+        "numar": "069994313",
+        "numar_international": "+37369994313",
+        "link_direct": "https://wa.me/37369994313"
+      },
+      "facebook": {
+        "pagina": "materialedeconstructieruvilim",
+        "link": "https://www.facebook.com/materialedeconstructieruvilim"
+      },
+      "website": "https://www.ruvilim.md"
+    },
+    "livrare": {
+      "timp_garantat": "60 de minute",
+      "zona_principala": "or. Ungheni",
+      "zona_extinsa": "Municipiul Ungheni și raioanele/satele învecinate",
+      "metoda": "Autobasculante și transport specializat adaptat pentru descărcare rapidă"
+    },
+    "program_lucru": {
+      "luni_sambata": "08:00 - 18:00",
+      "duminica": "08:00 - 14:00"
+    }
+  },
+  "avantaje_principale": [
+    {
+      "titlu": "Livrare 60 Minute",
+      "descriere": "Rapiditate maximă în tot orașul Ungheni",
+      "icon": "fa-stopwatch"
+    },
+    {
+      "titlu": "Greutate Exactă",
+      "descriere": "Cântărire și volum 100% corect garantat",
+      "icon": "fa-weight-hanging"
+    },
+    {
+      "titlu": "Transport și descărcare",
+      "descriere": "Transport specializat pentru materiale",
+      "icon": "fa-truck-front"
+    },
+    {
+      "titlu": "Preț Direct de Depozit",
+      "descriere": "Fără intermediari, calitate superioară",
+      "icon": "fa-tags"
+    }
+  ],
+  "categorii_filtrare": [
+    {
+      "id": "all",
+      "nume": "Toate Materialele",
+      "numar_produse": 12
+    },
+    {
+      "id": "agregate",
+      "nume": "Nisip & Agregate"
+    },
+    {
+      "id": "zidarie",
+      "nume": "Zidărie & Ciment"
+    },
+    {
+      "id": "combustibil",
+      "nume": "Lemn & Combustibil"
+    }
+  ],
+  "materiale": [
+    {
+      "id": 1,
+      "nume": "Nisip / PGS",
+      "categorie_id": "agregate",
+      "eticheta": "Calitate 🔝",
+      "descriere": "Nisip spălat de râu, nisip fin cernut și amestec nisip-pietriș (PGS) optim pentru betoane, șape, tencuieli și zidărie.",
+      "ambalare": ["Vrac (la tonaj/m3)", "La sac"],
+      "densitate_medie_tone_m3": 1.60,
+      "imagine_principala": "images/nisip-pgs.jpg",
+      "galerie_imagini": [
+        { "src": "images/nisip-pgs.jpg", "titlu": "Nisip Spălat" },
+        { "src": "images/pgs.jpg", "titlu": "PGS Amestec" },
+        { "src": "images/nisip-1.jpg", "titlu": "Morman Nisip" },
+        { "src": "images/depozit-nisip-excavator.jpg", "titlu": "Depozit Excavator" },
+        { "src": "images/nisip-2.jpg", "titlu": "Nisip Cernut" },
+        { "src": "images/nisip-3.jpg", "titlu": "Stoc Nisip Ungheni" },
+        { "src": "images/nisip-spalat.jpg", "titlu": "Nisip Râu Spălat" }
+      ],
+      "comanda_tel": "069994313",
+      "link_whatsapp": "https://wa.me/37369994313?text=Bună%20ziua,%20doresc%20ofertă%20pentru%20Nisip%20/%20PGS"
+    },
+    {
+      "id": 2,
+      "nume": "Pietriş / Prundiş",
+      "categorie_id": "agregate",
+      "eticheta": "Calitate 🔝",
+      "descriere": "Pietriș concasat și prundiş de râu curat, disponibil în fracții variate pentru fundații, centuri, drumuri și drenaje.",
+      "fractii_disponibile": ["5-20 mm", "7-20 mm", "20-40 mm"],
+      "ambalare": ["Vrac", "La sac"],
+      "densitate_medie_tone_m3": 1.50,
+      "imagine_principala": "images/pietris.jpg",
+      "galerie_imagini": [
+        { "src": "images/pietris.jpg", "titlu": "Pietriș Concasat" },
+        { "src": "images/pietris-alb-1.jpg", "titlu": "Pietriș Alb Calcar" },
+        { "src": "images/pietris-alb-2.jpg", "titlu": "Stivă Pietriș Alb" },
+        { "src": "images/pietris-alb-3.jpg", "titlu": "Criblură Calcar" },
+        { "src": "images/pietris-alb-4.jpg", "titlu": "Pietriș Mărunțit" },
+        { "src": "images/prundis.jpg", "titlu": "Prundiş de Râu" },
+        { "src": "images/prundis-rau.jpg", "titlu": "Prundiş Rotunjit" },
+        { "src": "images/pietris-1.jpg", "titlu": "Munte Pietriș" },
+        { "src": "images/pietris-2.jpg", "titlu": "Fracție Medie" }
+      ],
+      "comanda_tel": "069994313",
+      "link_whatsapp": "https://wa.me/37369994313?text=Bună%20ziua,%20doresc%20ofertă%20pentru%20Pietriş%20/%20Prundiş"
+    },
+    {
+      "id": 3,
+      "nume": "Piatră but",
+      "categorie_id": "agregate",
+      "eticheta": "Fundații Solide",
+      "descriere": "Piatră dură naturală de carieră pentru temelii rezistente, ziduri de sprijin, garduri din piatră masivă și consolidări.",
+      "ambalare": ["Vrac (la tonaj/m3)"],
+      "densitate_medie_tone_m3": 1.45,
+      "imagine_principala": "images/piatra-but.jpg",
+      "galerie_imagini": [
+        { "src": "images/piatra-but.jpg", "titlu": "Piatra But Principală" },
+        { "src": "images/piatra-but-1.jpg", "titlu": "Piatră But Calibru Mare" },
+        { "src": "images/piatra-but-2.jpg", "titlu": "Piatră Zidărie" },
+        { "src": "images/piatra-but-3.jpg", "titlu": "Piatră Fundație" },
+        { "src": "images/piatra-but-4.jpg", "titlu": "Stoc Cariera Ungheni" }
+      ],
+      "comanda_tel": "069994313",
+      "link_whatsapp": "https://wa.me/37369994313?text=Bună%20ziua,%20doresc%20ofertă%20pentru%20Piatră%20but"
+    },
+    {
+      "id": 4,
+      "nume": "Meluza",
+      "categorie_id": "agregate",
+      "eticheta": "Finisaje & Amestecuri",
+      "descriere": "Făină de calcar și meluză curată, ideală pentru tencuieli decorative, mortar, amendamente de sol și aplicații speciale.",
+      "ambalare": ["Vrac", "La sac"],
+      "densitate_medie_tone_m3": 1.35,
+      "imagine_principala": "images/meluza.jpg",
+      "galerie_imagini": [
+        { "src": "images/meluza.jpg", "titlu": "Meluză Fină" },
+        { "src": "images/meluza-1.jpg", "titlu": "Morman Meluză" },
+        { "src": "images/meluza-2.jpg", "titlu": "Meluză Calcaroasă" },
+        { "src": "images/meluza-3.jpg", "titlu": "Stoc Depozit Ungheni" },
+        { "src": "images/meluza-4.jpg", "titlu": "Meluză Tencuieli" }
+      ],
+      "comanda_tel": "069994313",
+      "link_whatsapp": "https://wa.me/37369994313?text=Bună%20ziua,%20doresc%20ofertă%20pentru%20Meluza"
+    },
+    {
+      "id": 5,
+      "nume": "Fortan / Cotileţ",
+      "categorie_id": "zidarie",
+      "eticheta": "Zidărie Durabilă",
+      "descriere": "Blocuri de fortan rezistent vibropresat și cotileț calcaros natural pentru pereți portanți, anexe, garduri și construcții rapide.",
+      "ambalare": ["La bucată", "Pe palet"],
+      "imagine_principala": "images/fortan.jpg",
+      "galerie_imagini": [
+        { "src": "images/fortan.jpg", "titlu": "Blocuri Fortan" },
+        { "src": "images/cotilet-blocuri.jpg", "titlu": "Cotileț Calcaros" },
+        { "src": "images/cotilet-palet.jpg", "titlu": "Cotileț Paletizat" },
+        { "src": "images/fortan-stoc.jpg", "titlu": "Stoc Fortan Ungheni" },
+        { "src": "images/fortan-depozit.jpg", "titlu": "Depozit Fortan" }
+      ],
+      "comanda_tel": "069994313",
+      "link_whatsapp": "https://wa.me/37369994313?text=Bună%20ziua,%20doresc%20ofertă%20pentru%20Fortan%20/%20Cotileţ"
+    },
+    {
+      "id": 6,
+      "nume": "Ciment",
+      "categorie_id": "zidarie",
+      "eticheta": "Rezistență Înaltă",
+      "descriere": "Ciment Portland de calitate garantată (Premium 550, 500, 450) pentru betoane durabile, șape, tencuieli și mortare de înaltă performanță.",
+      "tipuri_disponibile": ["Premium 550", "Premium 500", "Premium 450"],
+      "ambalare": ["Saci 40 kg / 50 kg", "Paletizat"],
+      "imagine_principala": "images/ciment.jpg",
+      "galerie_imagini": [
+        { "src": "images/ciment-550.jpg", "titlu": "Premium 550" },
+        { "src": "images/ciment-500.jpg", "titlu": "Premium 500" },
+        { "src": "images/ciment-450.jpg", "titlu": "Premium 450" }
+      ],
+      "comanda_tel": "069994313",
+      "link_whatsapp": "https://wa.me/37369994313?text=Bună%20ziua,%20doresc%20ofertă%20pentru%20Ciment"
+    },
+    {
+      "id": 7,
+      "nume": "Cherestea",
+      "categorie_id": "combustibil",
+      "eticheta": "Lemn de Calitate",
+      "descriere": "Scândură, căpriori, grinzi, dulapi și leațuri de diferite secțiuni și lungimi pentru acoperișuri, mansarde și cofraje.",
+      "tipuri_disponibile": ["Scândură", "Grinzi", "Căpriori", "Dulapi", "Leațuri"],
+      "ambalare": ["Metru cub (m3)", "La bucată"],
+      "imagine_principala": "images/cherestea.jpg",
+      "galerie_imagini": [
+        { "src": "images/cherestea.jpg", "titlu": "Scândură Calitate" },
+        { "src": "images/cherestea-1.jpg", "titlu": "Cherestea Stivă" },
+        { "src": "images/cherestea-2.jpg", "titlu": "Grinzi Construcție" },
+        { "src": "images/cherestea-3.jpg", "titlu": "Dulapi & Căpriori" },
+        { "src": "images/cherestea-4.jpg", "titlu": "Depozit Lemn Ungheni" }
+      ],
+      "comanda_tel": "069994313",
+      "link_whatsapp": "https://wa.me/37369994313?text=Bună%20ziua,%20doresc%20ofertă%20pentru%20Cherestea"
+    },
+    {
+      "id": 8,
+      "nume": "Cărbune",
+      "categorie_id": "combustibil",
+      "eticheta": "Calitate 🔝",
+      "descriere": "Cărbune de înaltă calitate (antracit/sortat) cu putere calorică mare și ardere curată de lungă durată pentru cazane și sobe.",
+      "ambalare": ["La tonaj", "La sac"],
+      "imagine_principala": "images/carbune.jpg",
+      "galerie_imagini": [
+        { "src": "images/carbune-poster.jpg", "titlu": "Poster Oficial Foc" },
+        { "src": "images/carbune.jpg", "titlu": "Cărbune Sortat" },
+        { "src": "images/carbune-1.jpg", "titlu": "Antracit Lucios" },
+        { "src": "images/carbune-2.jpg", "titlu": "Morman Depozit" },
+        { "src": "images/carbune-3.jpg", "titlu": "Cărbune Premium" },
+        { "src": "images/carbune-4.jpg", "titlu": "Granulație Foc" }
+      ],
+      "comanda_tel": "069994313",
+      "link_whatsapp": "https://wa.me/37369994313?text=Bună%20ziua,%20doresc%20ofertă%20pentru%20Cărbune"
+    },
+    {
+      "id": 9,
+      "nume": "Lemne de foc / Brichete",
+      "categorie_id": "combustibil",
+      "eticheta": "Esență Tare",
+      "descriere": "Lemne de foc din esențe tari (stejar, frasin, salcâm), tăiate/despicate gata de foc stivuite pe paleți, plus brichete ecologice dense.",
+      "esente": ["Stejar", "Frasin", "Salcâm", "Brichete Rumeguș"],
+      "ambalare": ["La metru ster / m3", "Paleți / Boxe", "Saci"],
+      "imagine_principala": "images/lemne-semineu.jpg",
+      "galerie_imagini": [
+        { "src": "images/lemne-semineu.jpg", "titlu": "Șemineu Foc" },
+        { "src": "images/brichete-1.jpg", "titlu": "Brichete Foc" },
+        { "src": "images/lemne-palet-cutie.jpg", "titlu": "Paleți Boxă" },
+        { "src": "images/brichete-2.jpg", "titlu": "Brichete Dense" },
+        { "src": "images/lemne-foc-1.jpg", "titlu": "Lemne Palet" }
+      ],
+      "comanda_tel": "069994313",
+      "link_whatsapp": "https://wa.me/37369994313?text=Bună%20ziua,%20doresc%20ofertă%20pentru%20Lemne%20de%20foc%20/%20Brichete"
+    },
+    {
+      "id": 10,
+      "nume": "Granule de polistiren",
+      "categorie_id": "zidarie",
+      "eticheta": "Termoizolație",
+      "descriere": "Granule EPS virgine de calitate pentru șape ușoare termoizolante, umpluturi planșee, polistiren beton și pufuri.",
+      "utilizari": [
+        "Izolație termică și fonică pentru pardoseli și planșee",
+        "Șapă ușoară polistiren-beton",
+        "Umpluturi perne / pufuri"
+      ],
+      "ambalare": ["Saci mari Big Bag", "Saci 100L / 500L"],
+      "imagine_principala": "images/polistiren.jpg",
+      "galerie_imagini": [
+        { "src": "images/polistiren.jpg", "titlu": "Poster Oficial" },
+        { "src": "images/polistiren-depozit.jpg", "titlu": "Stoc Big Bag Depozit" }
+      ],
+      "comanda_tel": "069994313",
+      "link_whatsapp": "https://wa.me/37369994313?text=Bună%20ziua,%20doresc%20ofertă%20pentru%20Granule%20de%20polistiren"
+    },
+    {
+      "id": 11,
+      "nume": "Pavaj",
+      "categorie_id": "zidarie",
+      "eticheta": "Amenajări Curți",
+      "descriere": "Pavaj vibropresat rezistent, dale de beton și borduri pentru trotuare, alei, parcări și amenajarea durabilă a curților.",
+      "caracteristici": [
+        "Rezistență la uzură și sarcini mari",
+        "Rezistent la ciclurile îngheț-dezgheț",
+        "Design modern și paletă variată de culori"
+      ],
+      "ambalare": ["Metru pătrat (m2)", "Paletizat"],
+      "imagine_principala": "images/pavaj.jpg",
+      "galerie_imagini": [
+        { "src": "images/pavaj.jpg", "titlu": "Poster Oficial" },
+        { "src": "images/pavaj-depozit.jpg", "titlu": "Stoc Paleți Depozit" }
+      ],
+      "comanda_tel": "069994313",
+      "link_whatsapp": "https://wa.me/37369994313?text=Bună%20ziua,%20doresc%20ofertă%20pentru%20Pavaj"
+    },
+    {
+      "id": 12,
+      "nume": "Armătură",
+      "categorie_id": "zidarie",
+      "eticheta": "Rezistență Maximă",
+      "descriere": "Oțel beton striat (Ø 5.5, 8, 10, 12, 14, 16, 18 mm), sârmă de legat și plasă sudată pentru fundații și structuri de beton armat.",
+      "diametre_disponibile_mm": [5.5, 8, 10, 12, 14, 16, 18],
+      "produse_conexe": ["Plasă sudată", "Sârmă de legat", "Bare BST/PC"],
+      "ambalare": ["La legătură / tonaj", "La bară (6m / 12m)"],
+      "imagine_principala": "images/armatura.jpg",
+      "galerie_imagini": [
+        { "src": "images/armatura.jpg", "titlu": "Poster Oficial" },
+        { "src": "images/armatura-depozit.jpg", "titlu": "Stoc Bare Depozit" }
+      ],
+      "comanda_tel": "069994313",
+      "link_whatsapp": "https://wa.me/37369994313?text=Bună%20ziua,%20doresc%20ofertă%20pentru%20Armătură"
+    }
+  ],
+  "calculator_estimare_materiale": {
+    "titlu": "Calculator Interactiv Necesar Materiale",
+    "formula": "Volum (m³) = Lungime (m) × Lățime (m) × Grosime (m); Tonaj (t) = Volum × Coeficient Densitate",
+    "materiale_suportate": [
+      {
+        "cod": "nisip",
+        "nume": "Nisip Spălat",
+        "densitate_tone_m3": 1.55
+      },
+      {
+        "cod": "pgs",
+        "nume": "Nisip / PGS Amestec",
+        "densitate_tone_m3": 1.65
+      },
+      {
+        "cod": "pietris",
+        "nume": "Pietriş / Prundiş",
+        "densitate_tone_m3": 1.50
+      },
+      {
+        "cod": "piatra",
+        "nume": "Piatră but",
+        "densitate_tone_m3": 1.45
+      },
+      {
+        "cod": "meluza",
+        "nume": "Meluza",
+        "densitate_tone_m3": 1.35
+      }
+    ]
+  },
+  "galerie_foto_bannere": [
+    {
+      "src": "images/banner-totul-pentru-casa.jpg",
+      "titlu": "Totul pentru casa ta - RUVILIM",
+      "descriere": "Excavator și basculantă încărcând materiale pe șantier"
+    },
+    {
+      "src": "images/banner-volvo-incarcator.jpg",
+      "titlu": "Materiale Premium Încărcător Volvo",
+      "descriere": "Încărcător frontal Volvo, cărămidă, ciment, fortan"
+    },
+    {
+      "src": "images/banner-excavator-auriu.jpg",
+      "titlu": "Construim Viitorul - Calitate Garantată",
+      "descriere": "Excavator mare și basculantă Mercedes"
+    },
+    {
+      "src": "images/banner-man-camion.jpg",
+      "titlu": "Camion MAN în Carieră",
+      "descriere": "Camion MAN mare alb/negru Ruvilim în cariera de piatră"
+    },
+    {
+      "src": "images/banner-basculanta-galbena.jpg",
+      "titlu": "Livrare Rapidă Basculantă Galbenă",
+      "descriere": "Basculantă mare, excavator și mostre materiale"
+    },
+    {
+      "src": "images/banner-materiale-1.jpg",
+      "titlu": "Materiale pe care te poți baza",
+      "descriere": "Piatră but, nisip, pietriș, cotileț, ciment, cherestea"
+    },
+    {
+      "src": "images/banner-tot-nevoie-2.jpg",
+      "titlu": "Tot ce ai nevoie pentru construcția ta",
+      "descriere": "Concasare agregate, ciment, cherestea, fortan"
+    },
+    {
+      "src": "images/banner-ardezie-saci-3.jpg",
+      "titlu": "Ardezie, Pavaj, Cotileț, Saci cu Nisip",
+      "descriere": "Materiale diverse la sac și palet"
+    },
+    {
+      "src": "images/banner-imprejurimi-4.jpg",
+      "titlu": "Livrare Rapidă Ungheni și Împrejurimi",
+      "descriere": "Cărbune, nisip, pietriș, meluză, piatră but"
+    },
+    {
+      "src": "images/banner-stivuitor-1.jpg",
+      "titlu": "Stivuitor și Paleți Ciment",
+      "descriere": "Încărcare rapidă cu stivuitor în depozit"
+    },
+    {
+      "src": "images/banner-bca-fortan-2.jpg",
+      "titlu": "Blocuri BCA, Fortan, Cotileț",
+      "descriere": "Zidărie completă și cărămidă"
+    },
+    {
+      "src": "images/banner-camion-ruvilim-3.jpg",
+      "titlu": "Camion Volvo RUVILIM",
+      "descriere": "Proiecte durabile și transport agregate"
+    },
+    {
+      "src": "images/carbune-poster.jpg",
+      "titlu": "Cărbune la Tonaj și Sac",
+      "descriere": "Căldură și confort pentru casa ta"
+    },
+    {
+      "src": "images/polistiren.jpg",
+      "titlu": "Granule de Polistiren Poster",
+      "descriere": "Termoizolație și șape ușoare"
+    },
+    {
+      "src": "images/pavaj.jpg",
+      "titlu": "Pavaj Rezistent Elegant Durabil",
+      "descriere": "Dale beton și amenajări curți"
+    },
+    {
+      "src": "images/armatura.jpg",
+      "titlu": "Armătură Oțel Beton Poster",
+      "descriere": "Bare oțel diametre 5.5 - 18 mm"
+    }
+  ]
+}
